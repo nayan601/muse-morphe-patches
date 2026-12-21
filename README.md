@@ -34,9 +34,11 @@ For agents/tester setup, see [AGENT_SETUP.md](AGENT_SETUP.md) or download the re
 the [test-kit-v1.0.0 release](https://github.com/nayan601/muse-morphe-patches/releases/tag/test-kit-v1.0.0).
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/nayan601/muse-morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-#### The patch list is generated automatically on the first release.
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Muse**](PATCHES.md#muse-comfacebookaura) | 2 | — | [`com.facebook.aura`](https://play.google.com/store/apps/details?id=com.facebook.aura) |
 <!-- PATCHES_END -->
 
 ## 🛠️ Building locally
